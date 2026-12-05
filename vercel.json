@@ -1,0 +1,1 @@
+{"redirects":[{"destination":"https://wulin-portal-wulin.vercel.app","permanent":false,"source":"/portal"},{"destination":"https://wulin-portal-wulin.vercel.app/:path*","permanent":false,"source":"/portal/:path*"}]}
